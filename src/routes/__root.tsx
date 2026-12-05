@@ -34,6 +34,7 @@ function RootDocument({ children }: { children: React.ReactNode }) {
       <head>
         {/* Google Tag Manager */}
         <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-T38R8KQH"></script>
+        <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-K6XXC375"></script>
         <script
           dangerouslySetInnerHTML={{
             __html: `window.dataLayer = window.dataLayer || [];
